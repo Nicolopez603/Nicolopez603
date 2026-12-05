@@ -293,7 +293,7 @@ def card(t, theme, title, desc, tags, badge):
                     f'<text x="{x+tw/2:.0f}" y="{H-26}" text-anchor="middle" font-family="{SANS}" font-size="13" '
                     f'font-weight="600" fill="{col}">{escape(tag)}</text>')
         x += tw + 8
-    style = ".r{animation:up .7s ease-out both}@keyframes up{from{transform:translateY(10px)}to{transform:none}}"
+    style = ""
     return svg(W, H, '<g class="r">' + "".join(body) + "</g>", style, title)
 
 
