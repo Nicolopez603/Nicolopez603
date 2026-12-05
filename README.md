@@ -1,72 +1,90 @@
-<h1>Hi, I'm Nico López <img src="https://user-images.githubusercontent.com/1303154/88677602-1635ba80-d120-11ea-84d8-d263ba5fc3c0.gif" width="30" alt=""></h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img alt="Nico López — Forward Deployed / Applied AI Engineer. LLMs, RAG and agents in production. Founder @ Autoclínicas. Open to FDE, Solutions and Applied AI roles, remote in the Americas." src="assets/hero-light.svg" width="100%">
+</picture>
 
-**Forward Deployed / Applied AI Engineer** · LLMs, RAG & agents in production · Founder @ **Autoclínicas** · Argentina 🇦🇷
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-dark.svg">
+  <img alt="Impact: 3,000+ WhatsApp chats per month at Instituto de Cardiología; +100% revenue by month two for an Autoclínicas client; 500K+ users on Scotiabank's banking app; 2M+ citizens on infra migrated for the Municipality of Córdoba." src="assets/metrics-light.svg" width="100%">
+</picture>
 
-> I take AI from demo to production inside the customer's operation.
+### 👋 About me
 
-I own the whole loop: customer discovery, scoping, legacy and API integration, LLMs/RAG/agents, workflows, evals and regression testing, deploy, monitoring and iteration after go-live. I come from QA, which is why I care about **evals, regressions and handoff**, not just the first demo.
+**I take AI from demo to production inside the customer's operation.** As founder of Autoclínicas I build WhatsApp reception and automation for clinics, integrated with medical systems that are 20+ years old and have no modern APIs. I come from QA, which is why I care about **evals, regressions and handoff**, not just the first demo.
 
-🟢 **Open to** Forward Deployed, Solutions and Applied AI Engineer roles · remote in the Americas
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/loop-dark.svg">
+  <img alt="I own the whole loop: discovery, scoping, legacy and API integration, LLMs/RAG/agents, evals and regressions, deploy and monitoring, iteration after go-live." src="assets/loop-light.svg" width="100%">
+</picture>
 
----
+### 🚀 Experience
 
-### 🚀 What I've shipped
+<sub>Click each role to expand it.</sub>
 
-| Where | What | Impact |
-| --- | --- | --- |
-| **Autoclínicas** · Instituto de Cardiología de La Plata | WhatsApp reception, scheduling, confirmations and reminders, integrated with 20-year-old medical systems that had no modern APIs | **50+ physicians**, **3,000+ conversations/month**, **revenue up 100%** by month two |
-| **Autoclínicas** · Grupo Sarti | End-to-end delivery: requirements, demo, iteration and production. Landing page plus an internal vaccination system with calendar and dose tracking | Live in production |
-| **Ensitech** | Production LLM systems (OpenAI, Anthropic), RAG on Qdrant, real-time voice agents (Deepgram, ElevenLabs, WebRTC/SIP), eval suites in CI | Regressions in LLM and voice-agent behavior caught **before each release** |
-| **Scotiabank** | QA automation for a retail banking app in a regulated environment; led a 3-person test team | **500,000+ users** · releases from **monthly to biweekly** · 2FA token adopted by **78,000+ customers** |
-| **Prosegur** | Playwright framework from scratch, CI/CD with Jenkins and Docker, n8n automations from production feedback to Jira | New-hire ramp from **3 weeks to 5 days** |
-| **Nubilink** · Municipality of Córdoba | AWS cloud migration, infra and deploys fully automated with Terraform | **2M+ users**, services kept running through the cutover |
+<details open>
+<summary><b>Autoclínicas</b> · Founder &amp; Forward Deployed AI Engineer · <i>Jun 2025 – present</i></summary>
+<br>
+
+AI automation for clinics, hospitals and pharmacies. Each client is a deployment: discovery, integration with their systems, go-live and operation.
+
+- **Instituto de Cardiología de La Plata:** WhatsApp reception for **50+ physicians** and **3,000+ conversations a month**, integrated with 20-year-old medical systems with no modern APIs. **Revenue up 100%** by month two.
+- **Grupo Sarti:** end-to-end delivery from requirements to production. Landing page plus an internal vaccination system with calendar and dose tracking.
+- Official Meta WhatsApp Business API partnership, workflow orchestration in **n8n**, infra on **DigitalOcean**, and a production omnichannel platform with a chatbot-driven CRM.
+</details>
+
+<details>
+<summary><b>Prosegur</b> · Senior QA Automation Engineer · <i>May 2025 – Apr 2026</i></summary>
+<br>
+
+- Designed a **Playwright** framework from scratch for regression and smoke testing across multiple applications.
+- CI/CD with **Jenkins, Docker and Git** so every release ran automated tests.
+- **n8n** automations into Microsoft Teams: real-time bug notifications and automatic Jira tickets from production feedback.
+- Onboarding and QA docs that cut new-hire ramp from **3 weeks to 5 days**.
+</details>
+
+<details>
+<summary><b>Ensitech</b> · AI Engineer · QA Automation Engineer · <i>Jan 2024 – May 2025</i></summary>
+<br>
+
+- Production LLM systems (**OpenAI, Anthropic**) with session memory and context layering.
+- Real-time voice and chat agents (**Deepgram, ElevenLabs, WebRTC/SIP**) tuned for low latency under load.
+- **RAG on Qdrant** so agents answer from the customer's real knowledge instead of hallucinating.
+- **Eval suites in CI** to catch regressions in LLM and voice-agent behavior before each release.
+- Built the QA department from scratch: E2E on iOS, Android and web with **Playwright**.
+</details>
+
+<details>
+<summary><b>Scotiabank</b> · QA Automation Engineer · <i>Jun 2022 – Jan 2024</i></summary>
+<br>
+
+- Quality for a retail banking app with **500,000+ users**, in a compliance-heavy environment. Led a 3-person test team.
+- Redesigned the test flow for continuous delivery: releases from **monthly to biweekly**.
+- Helped launch digital loans, instant interbank transfers and a 2FA token adopted by **78,000+ customers**.
+</details>
+
+<details>
+<summary><b>Nubilink</b> · DevOps Automation Engineer · <i>Jul 2021 – Jun 2022</i></summary>
+<br>
+
+- Cloud migration on **AWS** for the Municipality of Córdoba (**2M+ users**), with infra and deploys fully automated with **Terraform**, Docker and Jenkins.
+</details>
 
 ### 🧰 Stack
 
-**AI & LLMs**
-
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge)
-![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white)
-![Deepgram](https://img.shields.io/badge/Deepgram-13EF93?style=for-the-badge&logo=deepgram&logoColor=black)
-![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge&logo=elevenlabs&logoColor=white)
-![WebRTC](https://img.shields.io/badge/WebRTC%20%2F%20SIP-333333?style=for-the-badge&logo=webrtc&logoColor=white)
-
-**Automation & integrations**
-
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Make](https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=make&logoColor=white)
-![WhatsApp Business API](https://img.shields.io/badge/WhatsApp%20Business%20API-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
-
-**Infra & DevOps**
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
-![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-**Quality**
-
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![LLM evals in CI](https://img.shields.io/badge/LLM%20evals%20in%20CI-555555?style=for-the-badge)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img alt="Stack — AI & LLMs: OpenAI, Anthropic, Qdrant, Deepgram, ElevenLabs, WebRTC/SIP. Automation: n8n, Make, WhatsApp Business API. Infra & DevOps: AWS, DigitalOcean, Terraform, Docker, Jenkins, GitHub Actions, Linux. Quality: Playwright, LLM evals in CI, Jira." src="assets/stack-light.svg" width="100%">
+</picture>
 
 ### 🌱 Open source
 
-| Project | What it is |
-| --- | --- |
-| [**Recursos de Testing**](https://github.com/Nicolopez603/recursos-testing) | Curated list of software testing & QA resources in Spanish and English: learning path, courses, books, practice sites, tools and AI for testing. Links verified automatically every week. |
-| [**Hackeando las entrevistas**](https://github.com/Nicolopez603/hackeando-las-entrevistas) | Spanish-language guide to software job interviews, stage by stage: HR, technical challenge, technical and behavioral interviews, questions to ask the company, and tips. Open to community contributions. |
+<a href="https://github.com/Nicolopez603/recursos-testing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-recursos-dark.svg"><img alt="recursos-testing: curated testing and QA resources in Spanish and English" src="assets/card-recursos-light.svg" width="49%"></picture></a>
+<a href="https://github.com/Nicolopez603/hackeando-las-entrevistas"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-entrevistas-dark.svg"><img alt="hackeando-las-entrevistas: Spanish-language guide to software job interviews" src="assets/card-entrevistas-light.svg" width="49%"></picture></a>
 
-### 🌍 Languages
-
-Spanish (native) · English (professional working) · Portuguese (limited working)
-
-### 📫 Contact
+### 📫 Let's talk
 
 <a href="https://www.linkedin.com/in/nicolasmlopez1/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
 <a href="https://linktr.ee/Nicolopez"><img src="https://img.shields.io/badge/Linktree-43E55E?style=for-the-badge&logo=linktree&logoColor=black" alt="Linktree"></a>
 <a href="https://x.com/nicomlopez"><img src="https://img.shields.io/badge/@nicomlopez-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+
+<sub>🌍 Spanish (native) · English (professional) · Portuguese (limited)</sub>
