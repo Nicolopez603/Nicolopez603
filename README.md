@@ -59,6 +59,7 @@ I own the whole loop: customer discovery, scoping, legacy and API integration, L
 | Project | What it is |
 | --- | --- |
 | [**Recursos de Testing**](https://github.com/Nicolopez603/recursos-testing) | Curated list of software testing & QA resources in Spanish and English: learning path, courses, books, practice sites, tools and AI for testing. Links verified automatically every week. |
+| [**Hackeando las entrevistas**](https://github.com/Nicolopez603/hackeando-las-entrevistas) | Spanish-language guide to software job interviews, stage by stage: HR, technical challenge, technical and behavioral interviews, questions to ask the company, and tips. Open to community contributions. |
 
 ### 🌍 Languages
 
