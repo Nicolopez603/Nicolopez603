@@ -58,7 +58,7 @@ def hero(t, theme):
     @keyframes blink{{50%{{opacity:0}}}}
     .fade{{animation:fadein 1s ease-out both}}
     .d1{{animation-delay:.15s}} .d2{{animation-delay:.35s}} .d3{{animation-delay:.55s}}
-    @keyframes fadein{{from{{opacity:0;transform:translateY(10px)}}to{{opacity:1;transform:none}}}}
+    @keyframes fadein{{from{{transform:translateY(10px)}}to{{transform:none}}}}
     """
     body = [f"""
     <defs>
@@ -99,20 +99,19 @@ def hero(t, theme):
     </g>""")
     term_colors = {t["text"]: "#e6edf3", t["green"]: "#3fb950"}
     char_w = 9.1
-    start = 0.6
+    hold, erase = 3.2, 0.3          # 0-3.2s todo visible, borrado rápido, después se tipea de nuevo
     y0 = ty + 70
-    t_cursor = start
+    t_cursor = hold + erase + 0.4
     for i, (txt, col) in enumerate(lines):
         typing = 0.035 * len(txt) if i == 0 else 0.6
         a, b = t_cursor, t_cursor + typing
         t_cursor = b + (0.55 if i == 0 else 0.45)
         w = len(txt) * char_w + 12
-        pa, pb = a / T * 100, b / T * 100
-        ka, kb = pa / 100, pb / 100
+        k1, k2, ka, kb = hold / T, (hold + erase) / T, a / T, b / T
         y = y0 + i * 33
-        body.append(f'<clipPath id="c{i}"><rect x="{tx+20}" y="{y-20}" width="0" height="28">'
-                    f'<animate attributeName="width" values="0;0;{w:.0f};{w:.0f};0;0" '
-                    f'keyTimes="0;{ka:.4f};{kb:.4f};0.93;0.96;1" dur="{T}s" repeatCount="indefinite"/></rect></clipPath>'
+        body.append(f'<clipPath id="c{i}"><rect x="{tx+20}" y="{y-20}" width="{w:.0f}" height="28">'
+                    f'<animate attributeName="width" values="{w:.0f};{w:.0f};0;0;{w:.0f};{w:.0f}" '
+                    f'keyTimes="0;{k1:.4f};{k2:.4f};{ka:.4f};{kb:.4f};1" dur="{T}s" repeatCount="indefinite"/></rect></clipPath>'
                     f'<text clip-path="url(#c{i})" x="{tx+22}" y="{y}" font-family="{MONO}" font-size="14.5" '
                     f'fill="{term_colors[col]}">{escape(txt)}</text>')
     yc = y0 + len(lines) * 33
@@ -129,9 +128,9 @@ def metrics(t, theme):
              ("2M+", "citizens on migrated infra", "Municipality of Córdoba", t["orange"])]
     gap, n = 20, len(items)
     cw = (W - gap * (n - 1)) / n
-    style = ("@keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}"
+    style = ("@keyframes up{from{transform:translateY(16px)}to{transform:none}}"
              ".c{animation:up .8s cubic-bezier(.2,.7,.2,1) both}"
-             "@keyframes bar{from{transform:scaleX(0)}to{transform:scaleX(1)}}"
+             "@keyframes bar{from{transform:scaleX(.25)}to{transform:scaleX(1)}}"
              ".bar{transform-box:fill-box;transform-origin:left;animation:bar 1.4s cubic-bezier(.2,.7,.2,1) both}"
              "@keyframes shine{0%{transform:translateX(-300px)}60%,100%{transform:translateX(1500px)}}"
              ".shine{animation:shine 6s ease-in-out infinite 2s}")
@@ -229,7 +228,7 @@ def stack(t, theme):
     ]
     W, row_h, top = 1200, 64, 12
     H = top * 2 + row_h * len(groups)
-    style = ("@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}"
+    style = ("@keyframes pop{from{transform:translateY(8px)}to{transform:none}}"
              ".chip{animation:pop .5s ease-out both}")
     body = [f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="18" fill="{t["card"]}" stroke="{t["border"]}"/>']
     k = 0
@@ -294,7 +293,7 @@ def card(t, theme, title, desc, tags, badge):
                     f'<text x="{x+tw/2:.0f}" y="{H-26}" text-anchor="middle" font-family="{SANS}" font-size="13" '
                     f'font-weight="600" fill="{col}">{escape(tag)}</text>')
         x += tw + 8
-    style = ".r{animation:up .7s ease-out both}@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1}}"
+    style = ".r{animation:up .7s ease-out both}@keyframes up{from{transform:translateY(10px)}to{transform:none}}"
     return svg(W, H, '<g class="r">' + "".join(body) + "</g>", style, title)
 
 
