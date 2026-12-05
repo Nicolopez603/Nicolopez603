@@ -3,6 +3,14 @@
   <img alt="Nico López — Forward Deployed / Applied AI Engineer. LLMs, RAG and agents in production. Founder @ Autoclínicas. Open to FDE, Solutions and Applied AI roles, remote in the Americas." src="assets/hero-light.svg" width="100%">
 </picture>
 
+<h3 align="center">Forward Deployed Engineer · Applied AI Engineer · AI Solutions Engineer</h3>
+
+<p align="center">
+  LLMs · RAG · AI agents · Voice agents · LLM evals · Workflow automation · QA automation<br>
+  Healthcare &amp; Banking · Founder @ <b>Autoclínicas</b> · Argentina 🇦🇷<br>
+  🟢 <b>Open to Forward Deployed, Solutions and Applied AI Engineer roles — remote, Americas</b>
+</p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-dark.svg">
   <img alt="Impact: 3,000+ WhatsApp chats per month at Instituto de Cardiología; +100% revenue by month two for an Autoclínicas client; 500K+ users on Scotiabank's banking app; 2M+ citizens on infra migrated for the Municipality of Córdoba." src="assets/metrics-light.svg" width="100%">
@@ -10,7 +18,9 @@
 
 ### 👋 About me
 
-**I take AI from demo to production inside the customer's operation.** As founder of Autoclínicas I build WhatsApp reception and automation for clinics, integrated with medical systems that are 20+ years old and have no modern APIs. I come from QA, which is why I care about **evals, regressions and handoff**, not just the first demo.
+**I take AI from demo to production inside the customer's operation.** As founder of Autoclínicas I build WhatsApp reception and automation for clinics, integrated with medical systems that are 20+ years old and have no modern APIs.
+
+I own the whole loop: **customer discovery, scoping, legacy and API integration, LLMs / RAG / AI agents, n8n workflows, evals and regression testing, deploy, monitoring and iteration after go-live.** Before that I was an AI Engineer at Ensitech (production LLM systems, RAG, real-time voice agents) and a QA Automation Engineer at Scotiabank and Prosegur. Coming from QA is why I care about **evals, regressions and handoff**, not just the first demo.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/loop-dark.svg">
@@ -76,10 +86,18 @@ AI automation for clinics, hospitals and pharmacies. Each client is a deployment
   <img alt="Stack — AI & LLMs: OpenAI, Anthropic, Qdrant, Deepgram, ElevenLabs, WebRTC/SIP. Automation: n8n, Make, WhatsApp Business API. Infra & DevOps: AWS, DigitalOcean, Terraform, Docker, Jenkins, GitHub Actions, Linux. Quality: Playwright, LLM evals in CI, Jira." src="assets/stack-light.svg" width="100%">
 </picture>
 
+<sub><b>AI &amp; LLMs:</b> OpenAI, Anthropic (Claude), prompt engineering, RAG, Qdrant (vector DB), AI agents, voice agents, Deepgram (STT), ElevenLabs (TTS), WebRTC/SIP, LLM evals ·
+<b>Automation:</b> n8n, Make, WhatsApp Business API, REST APIs, legacy system integration ·
+<b>Infra &amp; DevOps:</b> AWS, DigitalOcean, Terraform, Docker, Jenkins, GitHub Actions, Linux, CI/CD ·
+<b>Quality:</b> Playwright, E2E testing, regression testing, API testing, mobile testing, Jira</sub>
+
 ### 🌱 Open source
 
 <a href="https://github.com/Nicolopez603/recursos-testing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-recursos-dark.svg"><img alt="recursos-testing: curated testing and QA resources in Spanish and English" src="assets/card-recursos-light.svg" width="49%"></picture></a>
 <a href="https://github.com/Nicolopez603/hackeando-las-entrevistas"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-entrevistas-dark.svg"><img alt="hackeando-las-entrevistas: Spanish-language guide to software job interviews" src="assets/card-entrevistas-light.svg" width="49%"></picture></a>
+
+- **[recursos-testing](https://github.com/Nicolopez603/recursos-testing)** — curated software testing &amp; QA resources in Spanish and English (300+ ⭐).
+- **[hackeando-las-entrevistas](https://github.com/Nicolopez603/hackeando-las-entrevistas)** — Spanish-language guide to software job interviews.
 
 ### 📫 Let's talk
 
